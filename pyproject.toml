@@ -1,0 +1,15 @@
+[project]
+name = "comfy-wavespeed-offline"
+description = "Offline-ready, memory-guarded repackaging of Comfy-WaveSpeed with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.1.9"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfy-wavespeed-offline"
+Upstream = "https://github.com/chengzeyi/Comfy-WaveSpeed"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "Comfy-WaveSpeed (Offline)"
+Icon = ""
