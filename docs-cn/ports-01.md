@@ -1,4 +1,4 @@
-# Comfy-WaveSpeed · 接线图册
+# Comfy WaveSpeed · 接线图册
 
 [返回节点索引](../README.md#catalog)
 
@@ -18,15 +18,7 @@
 
 工作流标识 `ApplyFBCacheOnModel`　·　菜单 `wavespeed`
 
-```mermaid
-flowchart LR
-    N["Apply First Block Cache"]
-    A["model · MODEL<br/>object_to_patch · STRING<br/>residual_diff_threshold · FLOAT<br/>start · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Apply First Block Cache · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,15 +36,7 @@ flowchart LR
 
 工作流标识 `EnhancedCompileModel`　·　菜单 `wavespeed`
 
-```mermaid
-flowchart LR
-    N["Compile Model+"]
-    A["model · *<br/>is_patcher · BOOLEAN<br/>object_to_patch · STRING<br/>compiler · STRING<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["*"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Compile Model+ · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -74,15 +58,7 @@ flowchart LR
 
 工作流标识 `EnhancedLoadDiffusionModel`　·　菜单 `wavespeed`
 
-```mermaid
-flowchart LR
-    N["Load Diffusion Model+"]
-    A["unet_name · COMBO<br/>weight_dtype · COMBO"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load Diffusion Model+ · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -96,15 +72,7 @@ flowchart LR
 
 工作流标识 `VelocatorCompileModel`　·　菜单 `wavespeed/velocator`
 
-```mermaid
-flowchart LR
-    N["Compile Model"]
-    A["model · *<br/>is_patcher · BOOLEAN<br/>object_to_patch · STRING<br/>memory_format · COMBO<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["*"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🚀Compile Model · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -126,15 +94,7 @@ flowchart LR
 
 工作流标识 `VelocatorLoadAndQuantizeClip`　·　菜单 `wavespeed/velocator`
 
-```mermaid
-flowchart LR
-    N["Load   Quantize CLIP"]
-    A["clip_name1 · COMBO<br/>clip_name2 · COMBO<br/>clip_name3 · COMBO<br/>type · COMBO<br/>另有 9 项"] -->|必填| N
-    N -->|输出| Z["CLIP"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🚀Load & Quantize CLIP · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -159,15 +119,7 @@ flowchart LR
 
 工作流标识 `VelocatorLoadAndQuantizeDiffusionModel`　·　菜单 `wavespeed/velocator`
 
-```mermaid
-flowchart LR
-    N["Load   Quantize Diffusion Model"]
-    A["unet_name · COMBO<br/>weight_dtype · COMBO<br/>lowvram · BOOLEAN<br/>full_load · BOOLEAN<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🚀Load & Quantize Diffusion Model · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -189,15 +141,7 @@ flowchart LR
 
 工作流标识 `VelocatorQuantizeModel`　·　菜单 `wavespeed/velocator`
 
-```mermaid
-flowchart LR
-    N["Quantize Model"]
-    A["model · MODEL<br/>object_to_patch · STRING<br/>quant_type · COMBO<br/>filter_fn · STRING<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🚀Quantize Model · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
